@@ -1,0 +1,287 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:22px 60px;
+    background:#151515;
+    border-bottom:1px solid #222;
+}
+
+.logo h1{
+    color:#ff7a00;
+    font-size:42px;
+    font-style:italic;
+    font-weight:700;
+}
+
+.nav-links{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:18px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ff7a00;
+}
+
+/* ================= CART SECTION ================= */
+
+.cart-section{
+    width:92%;
+    margin:50px auto;
+}
+
+.cart-section h1{
+    font-size:40px;
+    margin-bottom:10px;
+}
+
+.cart-section p{
+    color:#bdbdbd;
+    font-size:22px;
+    margin-bottom:40px;
+}
+
+/* ================= TABLE ================= */
+
+.cart-table{
+    background:#151515;
+    border-radius:20px;
+    padding:20px;
+    border:1px solid #252525;
+}
+.cart-header,
+.cart-row{
+    display:grid;
+    grid-template-columns:
+    3fr
+    1fr
+    1fr
+    1.8fr
+    1fr;
+    align-items:center;
+}
+
+.cart-header{
+    display:grid;
+    grid-template-columns:
+    3fr
+    1fr
+    1fr
+    1.2fr
+    120px;
+
+    padding:20px;
+    border-bottom:2px solid #ff7a00;
+
+    color:#ff7a00;
+    font-weight:bold;
+    font-size:18px;
+}
+
+.cart-row{
+    display:grid;
+    grid-template-columns:
+    3fr
+    1fr
+    1fr
+    1.5fr
+    60px;
+
+    align-items:center;
+
+    padding:28px 20px;
+
+    border-bottom:1px solid #2a2a2a;
+    min-height:65px;
+}
+
+.cart-row span.cart-header span{
+	text-align:center;
+}
+
+.cart-row:last-child{
+    border-bottom:none;
+}
+
+/* ================= ITEM ================= */
+
+.item-name{
+    font-size:20px;
+    font-weight:600;
+    color:white;
+    
+    text-align:left;
+}
+
+/* ================= PRICE ================= */
+
+.price,
+.total{
+    font-size:24px;
+    color:white;
+}
+
+/* ================= QUANTITY ================= */
+
+.qty{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:8px;
+    width:100px;
+}
+
+.qty span{
+    font-size:20px;
+    min-width:30px;
+    text-align:center;
+}
+
+.qnt-btn{
+    width:34px;
+    height:34px;
+
+    border:none;
+    border-radius:50%;
+
+    background:#ff7a00;
+    color:white;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.qnt-btn:hover{
+    background:#ff8c1a;
+    transform:scale(1.08);
+}
+
+/* ================= DELETE ICON ================= */
+
+.remove-btn{
+	min-width:90px;
+	height:38px;
+	display:flex;
+	justify-content:center;
+	align-items:center;
+	padding:0 15px;
+    width:45px;
+    height:45px;
+
+    border:1px solid #ff4444;
+    background:transparent;
+
+    color:#ff4444;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:14px;
+    font-weight:600;
+
+    transition:.3s;
+    padding-left:18px;
+}
+
+.remove-btn:hover{
+    background:#ff4444;
+    color:white;
+}
+
+/* ================= GRAND TOTAL ================= */
+
+.grand-total{
+    width:450px;
+
+    margin-left:auto;
+    margin-top:35px;
+
+    background:#151515;
+
+    border:1px solid #252525;
+    border-radius:15px;
+
+    padding:22px 30px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.grand-total h2:first-child{
+    color:white;
+}
+
+.grand-total h2:last-child{
+    color:#ff7a00;
+    font-size:38px;
+}
+
+/* ================= BOTTOM BUTTONS ================= */
+
+.bottom-buttons{
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+}
+
+.add-more{
+    border:2px solid #ff7a00;
+
+    color:white;
+    text-decoration:none;
+
+    padding:16px 28px;
+    border-radius:12px;
+
+    font-size:18px;
+    font-weight:600;
+}
+
+.add-more:hover{
+    background:#ff7a00;
+}
+
+.checkout{
+    background:#ff7a00;
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px 40px;
+    border-radius:12px;
+
+    font-size:20px;
+    font-weight:bold;
+}
+
+.checkout:hover{
+    background:#ff8c1a;
+}

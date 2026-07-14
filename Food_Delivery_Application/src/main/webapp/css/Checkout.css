@@ -1,0 +1,280 @@
+@charset "UTF-8";
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+/* ================= NAVBAR ================= */
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    padding:22px 60px;
+
+    background:#151515;
+    border-bottom:1px solid #252525;
+}
+
+.logo h1{
+    color:#ff7a00;
+    font-size:40px;
+    font-style:italic;
+}
+
+.nav-links{
+    display:flex;
+    gap:40px;
+    list-style:none;
+}
+
+.nav-links a{
+    color:white;
+    text-decoration:none;
+    font-size:18px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ff7a00;
+}
+
+/* ================= PAGE TITLE ================= */
+
+.page-title{
+    width:90%;
+    margin:40px auto;
+}
+
+.page-title h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.page-title p{
+    color:#bdbdbd;
+    font-size:18px;
+}
+
+/* ================= MAIN CONTAINER ================= */
+
+.checkout-container{
+    width:90%;
+    margin:auto;
+
+    display:grid;
+    grid-template-columns:1.5fr 1fr;
+
+    gap:35px;
+}
+
+/* ================= LEFT CARD ================= */
+
+.checkout-left{
+    background:#151515;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    border:1px solid #252525;
+}
+
+.checkout-left h2{
+    color:#ff7a00;
+    margin-bottom:25px;
+}
+
+/* ================= INPUTS ================= */
+
+.checkout-left input,
+.checkout-left textarea,
+.checkout-left select{
+
+    width:100%;
+
+    padding:14px 16px;
+
+    margin-bottom:18px;
+
+    border:1px solid #303030;
+
+    border-radius:10px;
+
+    background:#1d1d1d;
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+}
+
+.checkout-left input:focus,
+.checkout-left textarea:focus,
+.checkout-left select:focus{
+
+    border-color:#ff7a00;
+}
+
+.checkout-left textarea{
+    resize:none;
+    height:120px;
+}
+
+/* ================= PAYMENT ================= */
+
+.payment-box{
+    margin-top:10px;
+}
+
+.payment-box label{
+    display:block;
+    margin-bottom:12px;
+    cursor:pointer;
+    font-size:17px;
+}
+
+.payment-box input{
+    width:auto;
+    margin-right:8px;
+}
+
+/* ================= RIGHT CARD ================= */
+
+.checkout-right{
+    background:#151515;
+
+    padding:30px;
+
+    border-radius:18px;
+
+    border:1px solid #252525;
+
+    height:fit-content;
+}
+
+.checkout-right h2{
+    color:#ff7a00;
+    margin-bottom:25px;
+}
+
+/* ================= ORDER ITEMS ================= */
+
+.order-item{
+
+    display:flex;
+    justify-content:space-between;
+
+    padding:14px 0;
+
+    border-bottom:1px solid #2a2a2a;
+}
+
+.order-item:last-child{
+    border-bottom:none;
+}
+
+.item-name{
+    color:white;
+}
+
+.item-price{
+    color:#ff7a00;
+    font-weight:bold;
+}
+
+/* ================= BILL SECTION ================= */
+
+.bill{
+    margin-top:25px;
+}
+
+.bill-row{
+    display:flex;
+    justify-content:space-between;
+
+    margin-bottom:15px;
+
+    color:#cfcfcf;
+}
+
+.bill hr{
+    border:none;
+    border-top:1px solid #333;
+    margin:15px 0;
+}
+
+.total-row{
+
+    display:flex;
+    justify-content:space-between;
+
+    font-size:24px;
+    font-weight:bold;
+}
+
+.total-row span:last-child{
+    color:#ff7a00;
+}
+
+/* ================= BUTTON ================= */
+
+.place-order{
+
+    width:100%;
+
+    margin-top:30px;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#ff7a00;
+
+    color:white;
+
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.place-order:hover{
+
+    background:#ff8c1a;
+
+    transform:translateY(-2px);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    .checkout-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .navbar{
+
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .nav-links{
+        gap:20px;
+    }
+}
